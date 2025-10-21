@@ -1,0 +1,28 @@
+Print reverse a given text
+
+Text with Space!!
+Today is 10/05
+reversetext
+10/05/2025
+
+
+public class ReverseText{
+    public static void main(String [] args){
+        String str="reversetext";
+
+        System.out.println(getReverseText(str));
+    }
+    public static String getReverseText(String str){
+        String rev = "";
+        char[] arr = new char[str.length()];
+        for (int i = 0 ; i < str.length() ; i++){
+            rev = arr[i] + rev;
+        }
+
+    }
+        return rev;
+    }
+
+
+
+
